@@ -12,9 +12,9 @@ I'm also interested in model provenance and weight-level diffs: how users can in
 
 <!-- HF-STATS:START -->
 
-**14** public models · **62,122** total downloads · **61,211** in the last 30 days
+**14** public models · **63,364** total downloads · **62,050** in the last 30 days
 
-<sub>Updated 2026-12-01 21:16 JST</sub>
+<sub>Updated 2026-12-02 21:30 JST</sub>
 
 <!-- HF-STATS:END -->
 
