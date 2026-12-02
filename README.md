@@ -14,7 +14,7 @@ I'm also interested in model provenance and weight-level diffs: how users can in
 
 **14** public models · **63,364** total downloads · **62,050** in the last 30 days
 
-<sub>Updated 2026-12-02 21:30 JST</sub>
+<sub>Updated 2026-12-02 21:54 JST</sub>
 
 <!-- HF-STATS:END -->
 
